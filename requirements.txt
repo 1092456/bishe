@@ -1,0 +1,16 @@
+torch
+smartdict
+pandas
+scikit-learn
+termcolor
+refconfig
+oba
+numpy
+unitok
+transformers
+tqdm
+peft
+pigmento
+nltk
+Pillow
+PyYAML
